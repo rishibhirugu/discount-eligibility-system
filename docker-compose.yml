@@ -1,0 +1,11 @@
+services:
+  mongo:
+    image: mongo:7
+    container_name: discount-mongodb
+    restart: unless-stopped
+    ports:
+      - "27017:27017"
+    volumes:
+      - discount_mongo_data:/data/db
+volumes:
+  discount_mongo_data:
